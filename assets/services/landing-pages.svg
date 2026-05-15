@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#121416"/>
+  <rect x="90" y="74" width="1020" height="602" rx="34" fill="#1b1f23" stroke="#2b3034"/>
+  <rect x="138" y="126" width="438" height="446" rx="28" fill="#15191c"/>
+  <rect x="626" y="126" width="436" height="210" rx="28" fill="#23282d"/>
+  <rect x="658" y="162" width="210" height="20" rx="10" fill="#c7a46a"/>
+  <rect x="658" y="204" width="330" height="18" rx="9" fill="#4e555c"/>
+  <rect x="658" y="240" width="290" height="18" rx="9" fill="#383e44"/>
+  <rect x="658" y="278" width="170" height="44" rx="22" fill="#c7a46a"/>
+  <rect x="626" y="368" width="208" height="204" rx="24" fill="#20252a"/>
+  <rect x="854" y="368" width="208" height="204" rx="24" fill="#20252a"/>
+  <path d="M180 488c46-96 98-160 156-192 34-18 76-30 126-34 34-2 68 2 102 12" fill="none" stroke="#c7a46a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="246" cy="404" r="18" fill="#f3efe7"/>
+  <circle cx="346" cy="314" r="14" fill="#c7a46a"/>
+  <circle cx="454" cy="272" r="14" fill="#f3efe7" fill-opacity=".76"/>
+  <text x="138" y="108" fill="#f3efe7" font-family="Arial, sans-serif" font-size="34" font-weight="700">Landing Pages</text>
+</svg>

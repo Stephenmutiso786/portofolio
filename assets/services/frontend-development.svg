@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#101214"/>
+  <rect x="92" y="74" width="1016" height="602" rx="34" fill="#1a1d21" stroke="#2b3034"/>
+  <rect x="138" y="124" width="430" height="500" rx="28" fill="#14181b"/>
+  <rect x="186" y="176" width="334" height="28" rx="10" fill="#2b3034"/>
+  <rect x="186" y="234" width="250" height="18" rx="9" fill="#c7a46a"/>
+  <rect x="186" y="276" width="298" height="18" rx="9" fill="#4a5056"/>
+  <rect x="186" y="318" width="286" height="18" rx="9" fill="#4a5056"/>
+  <rect x="632" y="124" width="430" height="224" rx="28" fill="#20252a"/>
+  <rect x="632" y="400" width="430" height="224" rx="28" fill="#20252a"/>
+  <path d="M708 224l40 42-40 42" fill="none" stroke="#c7a46a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M912 224l-40 42 40 42" fill="none" stroke="#f3efe7" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M800 208l-28 116" fill="none" stroke="#6f767d" stroke-width="12" stroke-linecap="round"/>
+  <rect x="684" y="454" width="326" height="22" rx="11" fill="#f3efe7"/>
+  <rect x="684" y="500" width="250" height="18" rx="9" fill="#4a5056"/>
+  <rect x="684" y="540" width="164" height="40" rx="20" fill="#c7a46a"/>
+  <text x="138" y="106" fill="#f3efe7" font-family="Arial, sans-serif" font-size="34" font-weight="700">Frontend Development</text>
+</svg>

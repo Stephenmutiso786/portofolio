@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#121416"/>
+  <rect x="86" y="72" width="1028" height="606" rx="34" fill="#1a1e22" stroke="#2b2f34"/>
+  <rect x="126" y="118" width="948" height="70" rx="24" fill="#23282d"/>
+  <rect x="128" y="228" width="216" height="320" rx="24" fill="#20252a"/>
+  <rect x="372" y="228" width="216" height="320" rx="24" fill="#20252a"/>
+  <rect x="616" y="228" width="216" height="320" rx="24" fill="#20252a"/>
+  <rect x="860" y="228" width="216" height="320" rx="24" fill="#20252a"/>
+  <rect x="160" y="264" width="152" height="132" rx="18" fill="#c7a46a" fill-opacity=".32"/>
+  <rect x="404" y="264" width="152" height="132" rx="18" fill="#c7a46a" fill-opacity=".32"/>
+  <rect x="648" y="264" width="152" height="132" rx="18" fill="#c7a46a" fill-opacity=".32"/>
+  <rect x="892" y="264" width="152" height="132" rx="18" fill="#c7a46a" fill-opacity=".32"/>
+  <rect x="160" y="426" width="122" height="16" rx="8" fill="#f3efe7"/>
+  <rect x="404" y="426" width="122" height="16" rx="8" fill="#f3efe7"/>
+  <rect x="648" y="426" width="122" height="16" rx="8" fill="#f3efe7"/>
+  <rect x="892" y="426" width="122" height="16" rx="8" fill="#f3efe7"/>
+  <rect x="160" y="462" width="86" height="34" rx="17" fill="#c7a46a"/>
+  <rect x="404" y="462" width="86" height="34" rx="17" fill="#c7a46a"/>
+  <rect x="648" y="462" width="86" height="34" rx="17" fill="#c7a46a"/>
+  <rect x="892" y="462" width="86" height="34" rx="17" fill="#c7a46a"/>
+  <text x="126" y="102" fill="#f3efe7" font-family="Arial, sans-serif" font-size="34" font-weight="700">E-commerce Frontends</text>
+</svg>

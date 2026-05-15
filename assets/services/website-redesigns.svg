@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#111315"/>
+  <rect x="100" y="92" width="410" height="548" rx="30" fill="#171b1f" stroke="#2a2f33"/>
+  <rect x="690" y="92" width="410" height="548" rx="30" fill="#1d2227" stroke="#3a4046"/>
+  <rect x="146" y="136" width="318" height="42" rx="18" fill="#272c31"/>
+  <rect x="146" y="218" width="242" height="18" rx="9" fill="#4c5359"/>
+  <rect x="146" y="256" width="214" height="18" rx="9" fill="#41474d"/>
+  <rect x="146" y="306" width="196" height="40" rx="20" fill="#5a6067"/>
+  <rect x="736" y="136" width="318" height="42" rx="18" fill="#c7a46a"/>
+  <rect x="736" y="218" width="274" height="18" rx="9" fill="#f3efe7"/>
+  <rect x="736" y="256" width="234" height="18" rx="9" fill="#6d747b"/>
+  <rect x="736" y="306" width="196" height="40" rx="20" fill="#c7a46a"/>
+  <rect x="146" y="392" width="318" height="188" rx="24" fill="#23282d"/>
+  <rect x="736" y="392" width="318" height="188" rx="24" fill="#23282d"/>
+  <path d="M566 366h68" stroke="#c7a46a" stroke-width="12" stroke-linecap="round"/>
+  <path d="M610 328l36 38-36 38" fill="none" stroke="#c7a46a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="146" y="76" fill="#f3efe7" font-family="Arial, sans-serif" font-size="34" font-weight="700">Website Redesigns</text>
+</svg>

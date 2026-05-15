@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OFX Steve | Full Stack Developer</title>
+    <meta
+      name="description"
+      content="OFX Steve portfolio showcasing full stack development, projects, technical skills, and direct contact options."
+    />
+    <meta name="theme-color" content="#111827" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader__grid" id="loaderGrid"></div>
+      <div class="loader__label">Loading Portfolio</div>
+    </div>
+
+    <a class="skip-link" href="#about">Skip to content</a>
+
+    <header class="header" id="home">
+      <div class="top-line"></div>
+      <div class="container header__inner">
+        <a class="brand" href="#home" aria-label="Go to top">
+          <span class="brand__icon">⌘</span>
+          <span class="brand__copy">
+            <strong>OFX Steve</strong>
+            <span>
+              <span id="typedText"></span>
+              <span class="typed-cursor" aria-hidden="true"></span>
+            </span>
+          </span>
+        </a>
+
+        <nav class="nav nav--desktop" aria-label="Primary navigation">
+          <a class="nav__link" href="#home">Home</a>
+          <a class="nav__link" href="#about">About</a>
+          <a class="nav__link" href="#projects">Projects</a>
+          <a class="nav__link" href="#contact">Contact</a>
+        </nav>
+
+        <div class="header__actions">
+          <div class="social social--header" id="socialLinks" aria-label="Social links">
+            <a class="social__btn" data-social="tiktok" href="#" target="_blank" rel="noreferrer" aria-label="TikTok">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25h-3.13v12.58a2.83 2.83 0 1 1-2.83-2.83c.24 0 .48.03.7.09V9.11a5.96 5.96 0 0 0-.7-.04A5.96 5.96 0 1 0 15.8 15V8.63a8.05 8.05 0 0 0 4.79 1.57V6.98c-.34 0-.67-.1-1-.29Z"
+                />
+              </svg>
+            </a>
+            <a class="social__btn" data-social="facebook" href="#" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M13.5 22v-8.2h2.75l.41-3.2H13.5V8.56c0-.93.26-1.56 1.6-1.56h1.7V4.14c-.29-.04-1.29-.12-2.45-.12c-2.43 0-4.1 1.48-4.1 4.21v2.37H7.5v3.2h2.75V22h3.25Z"
+                />
+              </svg>
+            </a>
+            <a class="social__btn" data-social="instagram" href="#" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2.5A2.5 2.5 0 0 0 4.5 7v10A2.5 2.5 0 0 0 7 19.5h10a2.5 2.5 0 0 0 2.5-2.5V7A2.5 2.5 0 0 0 17 4.5H7Zm10.75 1.25a1 1 0 1 1 0 2a1 1 0 0 1 0-2ZM12 7a5 5 0 1 1 0 10a5 5 0 0 1 0-10Zm0 2.5A2.5 2.5 0 1 0 12 14.5A2.5 2.5 0 0 0 12 9.5Z"
+                />
+              </svg>
+            </a>
+          </div>
+
+          <a class="contact-btn" href="#contact">Contact Me</a>
+
+          <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <a class="mobile-menu__link" href="#home">Home</a>
+        <a class="mobile-menu__link" href="#about">About</a>
+        <a class="mobile-menu__link" href="#projects">Projects</a>
+        <a class="mobile-menu__link" href="#contact">Contact</a>
+        <a class="mobile-menu__cta" href="#contact">Contact Me</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="section about-section" id="about">
+        <div class="blob blob--left"></div>
+        <div class="blob blob--right"></div>
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="badge">About Me</p>
+            <h1 class="gradient-title">About Me</h1>
+            <p class="section-subtitle">
+              Full Stack Developer with a passion for creating exceptional digital experiences
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="profile-panel reveal">
+              <div class="profile-frame">
+                <img src="assets/profile.webp" alt="OFX Steve brand image" />
+              </div>
+              <div class="stat-badge stat-badge--top"><strong>3+</strong><span>Years Experience</span></div>
+              <div class="stat-badge stat-badge--bottom"><strong>20+</strong><span>Projects Completed</span></div>
+            </div>
+
+            <div class="about-copy reveal">
+              <h2>OFX Steve</h2>
+              <p>
+                I'm a passionate Software Engineer with expertise in full-stack development, specializing in
+                creating robust and scalable web applications. With a strong background in React, Node.js, and
+                modern web technologies, I transform complex problems into elegant digital solutions.
+              </p>
+
+              <div class="pill-list" id="focusAreas"></div>
+
+              <div class="tech-stack">
+                <h3>Technical Proficiency</h3>
+                <div class="skill-lines" id="aboutTechStack"></div>
+              </div>
+
+              <div class="about-actions">
+                <a class="action-btn action-btn--primary" href="assets/ofx-steve-cv.pdf" download>View Resume</a>
+                <a class="action-btn action-btn--secondary" href="#contact">Contact Me</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="stats-grid reveal" id="statsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section skills-section" id="skills">
+        <div class="blob blob--left"></div>
+        <div class="blob blob--right"></div>
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="badge">What I master</p>
+            <h2 class="gradient-title">Technical Expertise</h2>
+            <p class="section-subtitle">
+              Leveraging modern technologies to build powerful, scalable, and user-friendly applications
+            </p>
+          </div>
+
+          <div class="skills-grid" id="skillsGrid"></div>
+          <div class="tag-cloud reveal" id="tagCloud"></div>
+        </div>
+      </section>
+
+      <section class="section projects-section" id="projects">
+        <div class="blob blob--left"></div>
+        <div class="blob blob--right"></div>
+        <div class="container">
+          <div class="section-heading reveal">
+            <h2 class="gradient-title">My Projects</h2>
+          </div>
+
+          <div class="filters reveal" id="projectFilters"></div>
+          <div class="projects-grid" id="projectsGrid"></div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="blob blob--left"></div>
+        <div class="blob blob--right"></div>
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="badge">Get in Touch</p>
+            <h2 class="gradient-title">Contact Me</h2>
+            <p class="section-subtitle">Let's discuss your project and bring your ideas to life</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-card reveal" id="contactMethods"></div>
+
+            <div class="contact-form-wrap reveal">
+              <form class="contact-form" id="contactForm">
+                <label>
+                  <span>Full Name</span>
+                  <input type="text" name="name" placeholder="Your Name" required />
+                </label>
+                <label>
+                  <span>Email Address</span>
+                  <input type="email" name="email" placeholder="you@example.com" required />
+                </label>
+                <label>
+                  <span>Your Message</span>
+                  <textarea name="message" rows="5" placeholder="Type your message here..." required></textarea>
+                </label>
+
+                <button class="submit-btn" type="submit">
+                  <span>Send Message</span>
+                </button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__socials social" id="footerSocials"></div>
+        <p class="footer__copy">© <span id="year"></span> OFX Steve. All Rights Reserved.</p>
+        <p class="footer__stack">
+          Built with <span>HTML</span> | <span>CSS</span> | <span>JavaScript</span>
+        </p>
+      </div>
+    </footer>
+
+    <a class="whatsapp-float" id="whatsappFloat" href="#" target="_blank" rel="noreferrer" aria-label="Chat on WhatsApp">
+      <span class="whatsapp-float__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M20.52 3.48A11.86 11.86 0 0 0 12.09 0C5.56 0 .24 5.3.24 11.82c0 2.08.54 4.1 1.57 5.87L0 24l6.5-1.7a11.77 11.77 0 0 0 5.59 1.42h.01c6.52 0 11.83-5.3 11.83-11.82c0-3.16-1.23-6.12-3.41-8.42ZM12.1 21.72h-.01a9.8 9.8 0 0 1-5-1.37l-.36-.21l-3.86 1.01l1.03-3.76l-.23-.38a9.8 9.8 0 0 1-1.5-5.19C2.17 6.4 6.58 2 12.09 2c2.62 0 5.08 1.02 6.93 2.88a9.73 9.73 0 0 1 2.89 6.94c0 5.42-4.41 9.83-9.81 9.83Zm5.39-7.35c-.29-.14-1.72-.85-1.98-.95c-.27-.1-.46-.14-.66.15c-.19.29-.76.95-.93 1.15c-.17.19-.34.22-.63.07c-.29-.14-1.22-.45-2.32-1.43c-.86-.77-1.43-1.72-1.6-2.01c-.17-.29-.02-.45.13-.59c.13-.13.29-.34.43-.51c.14-.17.19-.29.29-.48c.1-.19.05-.36-.02-.51c-.08-.14-.66-1.58-.9-2.16c-.24-.57-.49-.49-.66-.5h-.56c-.19 0-.51.07-.77.36s-1.01.99-1.01 2.42s1.03 2.8 1.17 3c.15.19 2.01 3.07 4.86 4.3c.68.29 1.21.46 1.63.59c.69.22 1.32.19 1.82.11c.56-.08 1.72-.7 1.96-1.38c.24-.68.24-1.27.17-1.39c-.06-.12-.26-.19-.55-.34Z"
+          />
+        </svg>
+      </span>
+      <span class="whatsapp-float__text">
+        <span class="whatsapp-float__label">WhatsApp</span>
+        <span class="whatsapp-float__number" id="whatsappNumber"></span>
+      </span>
+    </a>
+
+    <div class="modal" id="projectModal" hidden>
+      <div class="modal__backdrop" data-close-modal></div>
+      <div class="modal__panel">
+        <button class="modal__close" type="button" data-close-modal aria-label="Close dialog">×</button>
+        <div class="modal__emoji">🚀</div>
+        <h3 class="modal__title">Coming Soon!</h3>
+        <p class="modal__text" id="modalText"></p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

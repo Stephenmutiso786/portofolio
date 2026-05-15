@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#111315"/>
+  <rect x="98" y="80" width="1004" height="590" rx="34" fill="#1a1e22" stroke="#2a2f33"/>
+  <circle cx="318" cy="300" r="132" fill="#23282d"/>
+  <circle cx="318" cy="300" r="96" fill="#c7a46a" fill-opacity=".22"/>
+  <circle cx="318" cy="264" r="38" fill="#c7a46a"/>
+  <path d="M230 402c28-52 72-84 88-84s60 32 88 84" fill="#c7a46a"/>
+  <rect x="520" y="180" width="410" height="28" rx="14" fill="#f3efe7"/>
+  <rect x="520" y="230" width="332" height="18" rx="9" fill="#4e555c"/>
+  <rect x="520" y="264" width="294" height="18" rx="9" fill="#3f454b"/>
+  <rect x="520" y="328" width="156" height="42" rx="21" fill="#c7a46a"/>
+  <rect x="170" y="500" width="250" height="106" rx="22" fill="#23282d"/>
+  <rect x="474" y="500" width="250" height="106" rx="22" fill="#23282d"/>
+  <rect x="778" y="500" width="250" height="106" rx="22" fill="#23282d"/>
+  <text x="170" y="154" fill="#f3efe7" font-family="Arial, sans-serif" font-size="34" font-weight="700">Portfolio Websites</text>
+</svg>
